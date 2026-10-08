@@ -5,7 +5,7 @@
 -->
 
 - 🎓 I’m a B.Tech student at VIT Bhopal University  
-- 📅 First-year undergraduate  
+- 📅 Second-year undergraduate  
 
 - 🌱 I’m currently learning programming and problem-solving  
 - 🔭 I’m working on beginner-level projects  
